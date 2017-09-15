@@ -1,6 +1,6 @@
 # Setup instructions
 
-Download the [latest release](https://github.com/BernieSumption/waveform-audio-player/archive/master.zip) and unpack it. The files you want are in the `release` folder. Copy `waveform-player.js` into your project and include it in an HTML page with `<script src="waveform-player.js" defer></script>` (the `defer` attribute isn't required, but it will slightly increase performance).
+Download the [latest release](https://github.com/BernieSumption/waveform-audio-player/archive/master.zip) and unpack it. The files you want are in the `release` folder. Copy `waveform-player.js` into your project and include it in an HTML page with `<script src="waveform-player.js" defer></script>` (the `defer` attribute isn't required, but it will slightly improve page load time).
 
 To provide SEO-friendliness, the specification for a Waveform player instance is just HTML. Here's an example that demonstrated pretty much all of Waveform's features:
 
